@@ -1,0 +1,3 @@
+com\ejemplo\rest\config\SecurityConfig.class
+com\ejemplo\rest\SpringSecurityRestApplication.class
+com\ejemplo\rest\controller\ApiController.class
