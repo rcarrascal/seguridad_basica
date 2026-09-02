@@ -41,7 +41,7 @@ public class SecurityConfig {
     public UserDetailsService userDetailsService(PasswordEncoder encoder) {
         var usuario = User.builder()
                 .username("usuario")
-                .password(encoder.encode("password123"))
+                .password(encoder.encode("usuario123"))
                 .roles("USER")
                 .build();
 
