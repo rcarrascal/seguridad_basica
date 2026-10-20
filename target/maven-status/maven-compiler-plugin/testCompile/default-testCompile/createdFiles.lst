@@ -1,0 +1,4 @@
+com\ejemplo\rest\service\CustomerServiceTest.class
+com\ejemplo\rest\service\ProductServiceTest.class
+com\ejemplo\rest\security\JwtUtilTest.class
+com\ejemplo\rest\service\UserDetailsServiceImplTest.class
