@@ -39,7 +39,7 @@ public class JwtUtil {
         try {
             Jwts.parser().verifyWith(clave).build().parseSignedClaims(token);
             return true;
-        } catch (JwtException e) {
+        } catch (JwtException | IllegalArgumentException e) {
             return false;
         }
     }
